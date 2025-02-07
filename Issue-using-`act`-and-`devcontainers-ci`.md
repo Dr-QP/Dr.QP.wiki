@@ -18,7 +18,7 @@ This can be worked around by creating the files under `/var/run/act/workflow/` o
 
 _Not sure how `act` should handle these kind of scenarios, but maybe if instead of copying the workspace into its container it could create a temporary copy of the workspace and the necessary files (like `/var/run/act/workflow/`) on the host file system. Then could bind mount this copy into all of the containers created for the given job run and all the steps of the job would work on the same copied workspace on the host file system._
 
-## Docker in Docker (DinD) and Docker outside of Docker DooD)
+## Docker in Docker (DinD) and (Docker outside of Docker DooD)
 
 https://shisho.dev/blog/posts/docker-in-docker/
 
