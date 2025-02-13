@@ -1,6 +1,7 @@
 # Install Ubuntu 24.04
 
 Ubuntu 24.04 is the only LTS currently supported by Raspberry Pi 5
+
 Install ROS and docker
 
 ## Update networkd to not wait for ethernet
