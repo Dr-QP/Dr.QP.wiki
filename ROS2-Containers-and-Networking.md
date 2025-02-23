@@ -3,7 +3,7 @@ ROS2 employs RTPS which relies on the multicast networking
 1. [ROS 2 and Kubernetes Basics](https://ubuntu.com/blog/exploring-ros-2-with-kubernetes)
 2. [ROS 2 on Kubernetes: a simple talker and listener setup](https://ubuntu.com/blog/ros-2-on-kubernetes-a-simple-talker-and-listener-setup)
 3. [Distribute ROS 2 across machines with MicroK8s](https://ubuntu.com/blog/distribute-ros-2-across-machines-with-kubernetes)
-4. 
+4. [Exploring ROS 2 Kubernetes configurations](https://ubuntu.com/blog/exploring-ros-2-kubernetes-configurations)
 
 
 More of the related stuff
