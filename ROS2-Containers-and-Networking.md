@@ -17,3 +17,9 @@ More of the related stuff
 Reference:
  - [Container networking overview](https://docs.docker.com/engine/network/)
  - [containernetworking/cni CNI - the Container Network Interface](https://github.com/containernetworking/cni)
+ - [Kubernetes Documentation/Getting started](https://kubernetes.io/docs/setup/)
+
+Network troubleshooting:
+ - [Nmap Cheat Sheet 2025: All the Commands & Flags](https://www.stationx.net/nmap-cheat-sheet/)
+ - [netshoot: a Docker + Kubernetes network trouble-shooting swiss-army container ](https://github.com/nicolaka/netshoot)
+ - 
