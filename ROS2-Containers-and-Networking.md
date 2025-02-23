@@ -12,6 +12,8 @@ More of the related stuff
 - [Robotics Distributed System based on Kubernetes](https://discourse.ros.org/t/robotics-distributed-system-based-on-kubernetes/12558)
 - [Kubernetes Robotics Distributed System Deep Dive](https://www.slideshare.net/slideshow/kerbernetes-robotics-distributed-system-deep-dive/232498065)
 - [FastDDS - New Discovery Server](https://discourse.ros.org/t/new-discovery-server/17383)
+- [96boards: Autoware everywhere | Running Cyclone DDS on Kubernetes](https://www.96boards.org/blog/cyclonedds_on_kubernetes/)
 
 Reference:
+ - [Container networking overview](https://docs.docker.com/engine/network/)
  - [containernetworking/cni CNI - the Container Network Interface](https://github.com/containernetworking/cni)
